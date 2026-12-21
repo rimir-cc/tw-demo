@@ -31,7 +31,8 @@
         "rimir/work-focus",
         "rimir/outline",
         "rimir/graphviz",
-        "rimir/mermaid"
+        "rimir/mermaid",
+        "rimir/md-bridge"
     ],
     "themes": [
         "tiddlywiki/vanilla",
